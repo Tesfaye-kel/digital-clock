@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Digital Clock</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="clock-container">
+        <div class="clock-wrapper">
+            <div class="clock">
+                <div class="time-display">
+                    <span class="hours" id="hours">00</span>
+                    <span class="separator">:</span>
+                    <span class="minutes" id="minutes">00</span>
+                    <span class="separator">:</span>
+                    <span class="seconds" id="seconds">00</span>
+                    <span class="ampm" id="ampm">AM</span>
+                </div>
+                <div class="date-display">
+                    <span class="day-name" id="dayName">Monday</span>
+                    <span class="date-separator">•</span>
+                    <span class="month" id="month">January</span>
+                    <span class="date" id="date">1</span>
+                    <span class="date-separator">,</span>
+                    <span class="year" id="year">2024</span>
+                </div>
+            </div>
+            <div class="glow-effects">
+                <div class="glow glow-1"></div>
+                <div class="glow glow-2"></div>
+                <div class="glow glow-3"></div>
+            </div>
+        </div>
+        
+        <div class="info-bar">
+            <div class="info-item">
+                <span class="info-label">Time Zone</span>
+                <span class="info-value" id="timezone">Local</span>
+            </div>
+            <div class="divider"></div>
+            <div class="info-item">
+                <span class="info-label">Week</span>
+                <span class="info-value" id="weekNumber">Week 1</span>
+            </div>
+            <div class="divider"></div>
+            <div class="info-item">
+                <span class="info-label">Day of Year</span>
+                <span class="info-value" id="dayOfYear">Day 1</span>
+            </div>
+        </div>
+        
+        <div class="toggle-container">
+            <button class="toggle-btn" id="toggleFormat">
+                <span class="toggle-text">12H</span>
+                <span class="toggle-slider"></span>
+                <span class="toggle-text">24H</span>
+            </button>
+        </div>
+    </div>
+    
+    <div class="particles" id="particles"></div>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
